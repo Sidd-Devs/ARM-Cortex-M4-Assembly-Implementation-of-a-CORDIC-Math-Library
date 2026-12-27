@@ -145,7 +145,7 @@ To see the waveforms, let the program keep running after the tests. Add `g_wave_
 
 ## Limitations
 
-- Results must fit in the Q16.16 range, about ±32768. Multiply and divide saturate outside it, but the other functions do not.
+- Results must fit in the Q16.16 range, about ±32768. Multiply, divide and tan saturate outside it, but magnitude does not.
 - `cordic_atan2` and `cordic_magnitude` are meant for inputs between 0.1 and 10000. Smaller inputs lose accuracy.
 - Cycle counts come from the simulator, not from a physical board.
 
